@@ -1,0 +1,12 @@
+{
+    "required": true,
+    "minVersion": "0.8",
+    "package": "de.philipp.viabedrock_buffer_fix.client.mixin",
+    "compatibilityLevel": "JAVA_25",
+    "client": [
+        "WorldPacketBufferMixin"
+    ],
+    "injectors": {
+        "defaultRequire": 1
+    }
+}
