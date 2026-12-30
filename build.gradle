@@ -32,11 +32,11 @@ dependencies {
 	// Fabric API. This is technically optional, but you probably want it anyway.
 	implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
 
-	modCompileOnly "com.terraformersmc:modmenu:22.0.0-rc.3"
-	modCompileOnly "me.shedaniel.cloth:cloth-config-fabric:26.4.173"
+	compileOnly "com.terraformersmc:modmenu:22.0.0-rc.3"
+	compileOnly "me.shedaniel.cloth:cloth-config-fabric:26.4.173"
 
-	modLocalRuntime "com.terraformersmc:modmenu:22.0.0-rc.3"
-	modLocalRuntime "me.shedaniel.cloth:cloth-config-fabric:26.4.173"
+	runtimeOnly "com.terraformersmc:modmenu:22.0.0-rc.3"
+	runtimeOnly "me.shedaniel.cloth:cloth-config-fabric:26.4.173"
 }
 
 processResources {
